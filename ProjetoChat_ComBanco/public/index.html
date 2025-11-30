@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Chat – Plataforma de Serviços</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="layout">
+
+<aside class="sidebar">
+  <h2 class="logo">Plataforma</h2>
+  <label>Usuário logado</label>
+  <select id="currentUser">
+    <option value="1">João</option>
+    <option value="2">Maria</option>
+    <option value="3">Carlos</option>
+  </select>
+
+  <h3>Contatos</h3>
+  <div class="contacts">
+    <button onclick="selectContact(1)">João</button>
+    <button onclick="selectContact(2)">Maria</button>
+    <button onclick="selectContact(3)">Carlos</button>
+  </div>
+</aside>
+
+<main class="chat-area">
+  <header class="chat-header">
+    <h2 id="contactName">Selecione um contato</h2>
+    <button id="btnLoad" class="reload">Atualizar</button>
+  </header>
+
+  <section id="messages" class="messages"></section>
+
+  <form id="messageForm" class="input-area">
+    <textarea id="messageInput" placeholder="Digite sua mensagem..."></textarea>
+    <button type="submit" class="send">Enviar</button>
+  </form>
+</main>
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>
